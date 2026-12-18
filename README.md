@@ -7,7 +7,7 @@
   <a href="#outputs">Outputs</a>
 </p>
 
-> **The [inference code](#inference) and [pretrained weights](#checkpoints) are available now.** We will release the full codebase in this repository after the paper is published.
+> **The [inference code](#inference) and [pretrained weights](#checkpoints) are available now.** We will update this repository with the full codebase upon acceptance of the paper.
 
 PhotonMatch matches two calibrated low-exposure images. It predicts a variance increment for each correspondence endpoint and uses the augmented covariances to refine the relative pose. The inference release contains the paper's final BrightCoord refiner and endpoint variance head.
 
