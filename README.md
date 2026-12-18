@@ -1,6 +1,5 @@
-<h1 align="center">PhotonMatch</h1>
-<p align="center"><strong>Learning Reliable Correspondences from Cross-Exposure Supervision for Low-Light Relative Pose Estimation</strong></p>
-<p align="center"><strong>Shanshan Liu</strong><br>Harbin Engineering University</p>
+<h1 align="center">PhotonMatch: Cross-Exposure Supervision for Low-Light Relative Pose Estimation</h1>
+<p align="center"><strong>Shanshan Liu, Tianshuo Zhang, Wei Wang, Meng Liu, Zhongchen Shi,<br>Wei Chen, Liang Xie, Ye Yan, and Erwei Yin</strong></p>
 <p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#checkpoints">Checkpoints</a> ·
