@@ -1,4 +1,4 @@
-<h1 align="center">PhotonMatch: Cross-Exposure Supervision for Low-Light Relative Pose Estimation</h1>
+<h1 align="center">PhotonMatch: Cross-Exposure Coordinate Supervision for Low-Light Relative Pose Estimation</h1>
 <p align="center"><strong>Shanshan Liu, Tianshuo Zhang, Wei Wang, Meng Liu, Zhongchen Shi,<br>Wei Chen, Liang Xie, Ye Yan, and Erwei Yin</strong></p>
 <p align="center">
   <a href="#installation">Installation</a> ·
